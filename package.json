@@ -1,0 +1,17 @@
+{
+  "name": "learningplaywright4x",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "Prrammod Dutta",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  },
+  "dependencies": {
+    "playwright": "^1.65.1"
+  }
+}
