@@ -1,4 +1,4 @@
-import { defineConfig, devices } from '@playwright/test';
+import { defineConfig, devices } from 'playwright/test';
 
 const isCI = !!(globalThis as typeof globalThis & {
   process?: { env?: Record<string, string | undefined> };
