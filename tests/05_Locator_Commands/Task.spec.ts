@@ -9,6 +9,13 @@ test('Verify the free trial consent requirement', async ({ page }) => {
     const createAccount = page.getByRole('button', { name: 'Create a Free Trial Account' });
     await expect(createAccount).toBeDisabled();
 
+    const AgreetoCommunicationsCheckbox = page.getByRole('checkbox', {
+        name: /I agree to receive communications from Wingify/,
+    });
+    await AgreetoCommunicationsCheckbox.check();
+    await expect(AgreetoCommunicationsCheckbox).toBeChecked();
+    await expect(createAccount).toBeDisabled();
+
     const privacyAndTermsCheckbox = page.getByRole('checkbox', {
         name: /I agree to Wingify's Privacy Policy & Terms/,
     });

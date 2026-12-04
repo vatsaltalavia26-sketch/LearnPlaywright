@@ -19,7 +19,7 @@ npx playwright install
 | [`02_Test_Annotations`](tests/02_Test_Annotations/) | `test.skip`, `test.fail`, `test.fixme`, `test.slow`, and grouping tests with `test.describe`. |
 | [`03_Playwright_Codegen`](tests/03_Playwright_Codegen/) | A recorded-style login flow and locator assertions. |
 | [`04_BCP_Browser_BrowserContext_Page`](tests/04_BCP_Browser_BrowserContext_Page/) | Browser contexts with desktop and mobile device settings. |
-| [`05_Locator_Commands`](tests/05_Locator_Commands/) | Navigation options such as timeouts, wait conditions, and referrers. |
+| [`05_Locator_Commands`](tests/05_Locator_Commands/) | Navigation options, sign-in error handling, and free-trial form validation with consent gating. |
 
 Most `*.spec.ts` files run with the Playwright Test runner. The basic folder also includes standalone Playwright library examples that demonstrate creating and closing browsers, contexts, and pages.
 
