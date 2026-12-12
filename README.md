@@ -57,12 +57,23 @@ npx playwright install chromium
 ```powershell
 npx playwright test
 npx playwright test --grep "verify Cura Health Service"
+npx playwright test tests/Tasks/Task_11_Dec.spec.ts
 npx playwright test --headed
 npx playwright test --ui
 npx playwright test --debug
 ```
 
 Tests visit external sites, so results can depend on network availability and those sites. Some examples use Playwright annotations to skip tests, mark expected failures, or flag work in progress.
+
+## BrowserStack demo workflow
+
+`tests/Tasks/Task_11_Dec.spec.ts` demonstrates a complete shopping flow:
+
+- Sign in with a demo user
+- Select an iPhone product
+- Add it to the cart and continue to checkout
+- Enter a shipping address
+- Submit the order and verify the success confirmation
 
 ## Reports
 
