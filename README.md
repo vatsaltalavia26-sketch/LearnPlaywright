@@ -1,6 +1,6 @@
 # LearnPlaywright
 
-Playwright examples and UI tests written in TypeScript. Tests are grouped by topic under `tests/`.
+Playwright examples and UI tests written in TypeScript. The project is organized as topic-based lessons covering browser fundamentals, locators, session storage, element filtering, tables, dropdowns, and custom reporting.
 
 ## Project structure
 
@@ -11,44 +11,48 @@ Learn_Playwright/
 │       └── playwright.yml
 ├── tests/
 │   ├── 01_Playwright_Basic/
-│   │   ├── 01_example.spec.ts
-│   │   ├── 02_multiple_context.ts
-│   │   ├── 03_normal_pw.ts
-│   │   └── 04_tta-verify.spec.ts
 │   ├── 02_Test_Annotations/
-│   │   ├── 06_TTA_Annotations.spec.ts
-│   │   └── 07_TTA_Describe.spec.ts
 │   ├── 03_Playwright_Codegen/
-│   │   └── 05_TTA_Cart_Codegen.spec.ts
 │   ├── 04_BCP_Browser_BrowserContext_Page/
-│   │   ├── 08_BCP_Example.spec.ts
-│   │   └── 09_TC_TTA_Cart_FullHD_iPhone.spec.ts
 │   ├── 05_Locator_Commands/
-│   │   ├── 10_TC_Navigation.spec.ts
-│   │   ├── 11_Project_VWO.spec.ts
-│   │   ├── 12_Project2_VWO_Freetrial.spec.ts
-│   │   ├── Task.spec.ts
-│   │   ├── Task1_Cura.spec.ts
-│   │   └── xpath_practice.png
-│   └── 06_Playwright_Locators/
-│       ├── 13_PW_Locators_Wingify.spec.ts
-│       ├── 14_PW_Locators_CURA.spec.ts
-│       └── 15_TTA_Cart.login.spec.ts
+│   ├── 06_Playwright_Locators/
+│   ├── 07_Session_Storage/
+│   ├── 08_Custom_Reporter/
+│   ├── 09_Multiple_Element_Filter/
+│   ├── 10_Webtables/
+│   ├── 11_Web_Select_Dropdown/
+│   └── Tasks/
 ├── utils/
 │   └── CustomReporter.ts
-├── gitignore.txt
+├── docs/
+│   └── images/
 ├── package-lock.json
 ├── package.json
 ├── playwright.config.ts
 └── README.md
 ```
 
-Generated output directories such as `node_modules/`, `test-results/`, `playwright-report/`, `allure-results/`, `allure-report/`, `reports/`, and `tta-report/` are created locally and are not part of the source tree above.
+The numbered test folders follow the learning sequence. `Tasks/` contains end-to-end practice exercises, and `utils/` contains the custom reporter. Test runs also create local output such as `test-results/`, `playwright-report/`, `allure-results/`, `allure-report/`, `reports/`, and `tta-report/`; these are generated artifacts, not lesson source.
+
+## What you'll practice
+
+- Browser, context, and page fundamentals, including multiple contexts and viewport emulation
+- Test annotations, code generation, locator strategies, and browser storage state
+- Filtering collections of elements, selecting dropdown values, and searching paginated tables
+- Generating HTML, TTA custom, and Allure test reports
+
+### Lesson illustrations
+
+| Find a row across pages | Native and custom dropdowns |
+| --- | --- |
+| ![Finding a row across table pages](docs/images/table-pagination.webp) | ![Native and custom dropdown controls](docs/images/dropdown-controls.webp) |
+
+![Creating a Playwright test with Codex](docs/images/codex-test-shortcut.webp)
 
 ## Setup
 
 ```powershell
-npm install
+npm ci
 npx playwright install chromium
 ```
 
@@ -63,7 +67,7 @@ npx playwright test --ui
 npx playwright test --debug
 ```
 
-Tests visit external sites, so results can depend on network availability and those sites. Some examples use Playwright annotations to skip tests, mark expected failures, or flag work in progress.
+Tests visit external sites, so results can depend on network availability and those sites. Some examples use Playwright annotations to skip tests, mark expected failures, or flag work in progress. A few tests pause for interactive inspection; use `--debug` or run the individual test when working with those examples.
 
 ## BrowserStack demo workflow
 
@@ -100,4 +104,4 @@ With `@playwright/test`, the runner provides a fresh browser context and `page` 
 
 ## Configuration and CI
 
-`playwright.config.ts` sets `tests/` as the test directory, enables parallel execution, configures Chromium, and selects the HTML, TTA, and Allure reporters. CI runs with one worker and retries failed tests twice. The GitHub Actions workflow in `.github/workflows/playwright.yml` runs tests on pushes and pull requests targeting `main` or `master`, then uploads the Playwright HTML report.
+`playwright.config.ts` sets `tests/` as the test directory, enables parallel execution, configures Chromium with a 1920 × 1080 viewport, and selects the HTML, TTA, and Allure reporters. CI runs with one worker and retries failed tests twice. The GitHub Actions workflow in `.github/workflows/playwright.yml` installs dependencies and browsers, runs the test suite on pushes and pull requests targeting `main` or `master`, then uploads the Playwright HTML report.

@@ -1,11 +1,34 @@
 import { chromium } from "playwright";
-import dotenv from 'dotenv';
 
-dotenv.config();
+declare const require: (id: string) => unknown;
+declare const process: { env: Record<string, string | undefined> };
 
-function requireEnv(name:string): string{
-        const value = process.env[name];
-        return value!;
+const { readFileSync } = require("node:fs") as {
+    readFileSync(path: string, encoding: string): string;
+};
+
+function loadEnvFile(path = ".env") {
+    try {
+        for (const line of readFileSync(path, "utf8").split(/\r?\n/)) {
+            const match = line.match(/^\s*([^#=\s]+)\s*=\s*["']?(.*?)["']?\s*$/);
+            if (match && process.env[match[1]] === undefined) {
+                process.env[match[1]] = match[2];
+            }
+        }
+    } catch {
+        // Environment variables may already be provided by the shell.
+    }
+}
+
+loadEnvFile();
+
+const env = (globalThis as typeof globalThis & {
+    process: { env: Record<string, string | undefined> };
+}).process.env;
+
+function requireEnv(name: string): string {
+    const value = env[name];
+    return value!;
 }
 
 const VWO_USER = requireEnv('VWO_USER');
