@@ -9,28 +9,81 @@ Learn_Playwright/
 ├── .github/
 │   └── workflows/
 │       └── playwright.yml
-├── tests/
-│   ├── 01_Playwright_Basic/
-│   ├── 02_Test_Annotations/
-│   ├── 03_Playwright_Codegen/
-│   ├── 04_BCP_Browser_BrowserContext_Page/
-│   ├── 05_Locator_Commands/
-│   ├── 06_Playwright_Locators/
-│   ├── 07_Session_Storage/
-│   ├── 08_Custom_Reporter/
-│   ├── 09_Multiple_Element_Filter/
-│   ├── 10_Webtables/
-│   ├── 11_Web_Select_Dropdown/
-│   ├── 12_iframe_Windows/
-│   ├── 13_JS_Alerts/
-│   └── Tasks/
-├── utils/
-│   └── CustomReporter.ts
 ├── docs/
 │   └── images/
+│       ├── browser-contexts.webp
+│       ├── codex-test-shortcut.webp
+│       ├── codegen-login.webp
+│       ├── dropdown-controls.webp
+│       ├── javascript-dialogs.webp
+│       ├── nested-frames.webp
+│       ├── popup-window.webp
+│       ├── prompts.md
+│       ├── table-pagination.webp
+│       └── viewport-emulation.webp
+├── tests/
+│   ├── 01_Playwright_Basic/
+│   │   ├── 01_example.spec.ts
+│   │   ├── 02_multiple_context.ts
+│   │   ├── 03_normal_pw.ts
+│   │   └── 04_tta-verify.spec.ts
+│   ├── 02_Test_Annotations/
+│   │   ├── 06_TTA_Annotations.spec.ts
+│   │   └── 07_TTA_Describe.spec.ts
+│   ├── 03_Playwright_Codegen/
+│   │   └── 05_TTA_Cart_Codegen.spec.ts
+│   ├── 04_BCP_Browser_BrowserContext_Page/
+│   │   ├── 08_BCP_Example.spec.ts
+│   │   └── 09_TC_TTA_Cart_FullHD_iPhone.spec.ts
+│   ├── 05_Locator_Commands/
+│   │   ├── 10_TC_Navigation.spec.ts
+│   │   ├── 11_Project_VWO.spec.ts
+│   │   ├── 12_Project2_VWO_Freetrial.spec.ts
+│   │   └── xpath_practice.png
+│   ├── 06_Playwright_Locators/
+│   │   ├── 13_PW_Locators_Wingify.spec.ts
+│   │   ├── 14_PW_Locators_CURA.spec.ts
+│   │   └── 15_TTA_Cart.login.spec.ts
+│   ├── 07_Session_Storage/
+│   │   ├── 16_TestWingifyDashboard.spec.ts
+│   │   └── SessionStorage.ts
+│   ├── 08_Custom_Reporter/
+│   │   ├── 17_TTACart_CurtomReporter.spec.ts
+│   │   └── 17_TTACart_CurtomReporter.ts
+│   ├── 09_Multiple_Element_Filter/
+│   │   ├── 18_ME.spec.ts
+│   │   ├── 19_ME_Footer.spec.ts
+│   │   └── 20_ME_Filter.spec.ts
+│   ├── 10_Webtables/
+│   │   ├── 21_WT.spec.ts
+│   │   ├── 22_WT_PW_Filter.spec.ts
+│   │   ├── 23_WT.spec.ts
+│   │   ├── 24_WT_Checkbox.spec.ts
+│   │   ├── 25_WT_Pagination.spec.ts
+│   │   └── 26_WT_Pagination.spec.ts
+│   ├── 11_Web_Select_Dropdown/
+│   │   ├── 27_DropDown.spec.ts
+│   │   ├── 28_L1_DropDown.spec.ts
+│   │   └── 28_L2_DropDown.spec.ts
+│   ├── 12_iframe_Windows/
+│   │   ├── 29_Iframe.spec.ts
+│   │   ├── 30_FrameSet.spec.ts
+│   │   ├── 31_Nested_Iframe.spec.ts
+│   │   └── 32_Windows.spec.ts
+│   ├── 13_JS_Alerts/
+│   │   ├── 33_Simple_AlertJS.Alerts.spec.ts
+│   │   ├── 34_Confirmation_AlertJS.Alerts.spec.ts
+│   │   └── 35_Prompt.AlertJS.spec.ts
+│   └── Tasks/
+│       ├── Task.spec.ts
+│       ├── Task1_Cura.spec.ts
+│       └── Task_11_Dec.spec.ts
+├── utils/
+│   └── CustomReporter.ts
 ├── package-lock.json
 ├── package.json
 ├── playwright.config.ts
+├── .gitignore
 └── README.md
 ```
 
