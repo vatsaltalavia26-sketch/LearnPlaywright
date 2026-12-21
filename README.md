@@ -19,6 +19,9 @@ Learn_Playwright/
 │       ├── nested-frames.webp
 │       ├── popup-window.webp
 │       ├── prompts.md
+│       ├── shadow-dom.webp
+│       ├── svg-controls.webp
+│       ├── svg-map-paths.webp
 │       ├── table-pagination.webp
 │       └── viewport-emulation.webp
 ├── tests/
@@ -74,6 +77,14 @@ Learn_Playwright/
 │   │   ├── 33_Simple_AlertJS.Alerts.spec.ts
 │   │   ├── 34_Confirmation_AlertJS.Alerts.spec.ts
 │   │   └── 35_Prompt.AlertJS.spec.ts
+│   ├── 14_SVG/
+│   │   ├── 36_SVG_Basic.spec.ts
+│   │   ├── 37_SVG_Advance.spec.ts
+│   │   ├── 38_SVG_Advance.spec.ts
+│   │   ├── 39_SVG_Map_Advance.spec.ts
+│   │   └── 40_SVG_Optimized_Map_Advance.spec.ts
+│   ├── 15_Shadow_DOM/
+│   │   └── 41_Shadow_DOM.spec.ts
 │   └── Tasks/
 │       ├── Task.spec.ts
 │       ├── Task1_Cura.spec.ts
@@ -214,6 +225,28 @@ Handles JavaScript alerts, confirmation dialogs, and prompts by accepting or dis
 - [35_Prompt.AlertJS.spec.ts](tests/13_JS_Alerts/35_Prompt.AlertJS.spec.ts)
 
 ![JavaScript dialog handling](docs/images/javascript-dialogs.webp)
+
+### 14 - SVG Controls and Maps
+
+Interacts with SVG controls, charts, and map regions using locators, attributes, labels, and accessibility roles.
+
+- [36_SVG_Basic.spec.ts](tests/14_SVG/36_SVG_Basic.spec.ts)
+- [37_SVG_Advance.spec.ts](tests/14_SVG/37_SVG_Advance.spec.ts)
+- [38_SVG_Advance.spec.ts](tests/14_SVG/38_SVG_Advance.spec.ts)
+- [39_SVG_Map_Advance.spec.ts](tests/14_SVG/39_SVG_Map_Advance.spec.ts)
+- [40_SVG_Optimized_Map_Advance.spec.ts](tests/14_SVG/40_SVG_Optimized_Map_Advance.spec.ts)
+
+| SVG controls | SVG map paths |
+| --- | --- |
+| ![SVG controls](docs/images/svg-controls.webp) | ![SVG map paths](docs/images/svg-map-paths.webp) |
+
+### 15 - Shadow DOM
+
+Uses Playwright locators and test IDs to interact with fields and controls inside shadow DOM and nested shadow hosts.
+
+- [41_Shadow_DOM.spec.ts](tests/15_Shadow_DOM/41_Shadow_DOM.spec.ts)
+
+![Shadow DOM controls](docs/images/shadow-dom.webp)
 
 ### Tasks
 
